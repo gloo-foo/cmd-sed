@@ -72,6 +72,7 @@ func TestSed(t *testing.T) {
 		{name: "S4 the first match", script: "s/a/x/", input: "aaa", want: []string{"xaa"}},
 		{name: "S4 g", script: "s/a/x/g", input: "aaa", want: []string{"xxx"}},
 		{name: "S4 a number", script: "s/a/x/2", input: "aaa", want: []string{"axa"}},
+		{name: "S4 the number 1", script: "s/a/x/1", input: "aaa", want: []string{"xaa"}},
 		{name: "S4 a long number", script: "s/a/x/11", input: "aaaaaaaaaaaa", want: []string{"aaaaaaaaaaxa"}},
 		{name: "S4 a number after the last match", script: "s/a/x/4", input: "aaa", want: []string{"aaa"}},
 		{name: "S4 a number and g", script: "s/a/x/2g", input: "aaa", want: []string{"axx"}},
